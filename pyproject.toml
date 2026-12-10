@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urlharvest"
+version = "1.0.0"
+description = "Years of archived URLs, sorted into what a tester wants: tokens left in query strings, backup files that may still download, old API versions, and the parameters worth testing for redirects, SSRF, traversal, IDOR and injection."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "recon", "wayback", "url-discovery", "parameters", "osint"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/URLHarvest"
+Issues = "https://github.com/BegdeBekir/URLHarvest/issues"
+
+[project.scripts]
+urlharvest = "urlharvest.cli:main"
+
+[tool.setuptools]
+packages = ["urlharvest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
