@@ -4,6 +4,10 @@
 
 **Years of archived URLs, sorted into what a tester wants: tokens left in query strings, backup files that may still download, old API versions, and the parameters worth testing for redirects, SSRF, traversal, IDOR and injection.**
 
+![URLHarvest — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Web archives and crawlers have seen paths the site no longer links to. URLHarvest pulls every URL of a domain (and
 its subdomains) from the Wayback Machine, Common Crawl, AlienVault OTX and urlscan.io, removes images and duplicates,
 and classifies the rest:

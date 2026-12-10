@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1051" height="420" viewBox="0 0 1051 420" role="img" aria-label="urlharvest — web lab">
+<rect width="1051" height="420" rx="10" fill="#0d1117"/>
+<rect width="1051" height="30" rx="10" fill="#161b22"/><rect y="20" width="1051" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="525" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">urlharvest — web lab</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">urlharvest lab.test --sources none --urls urls.txt --probe</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">CATEGORY        URL                                                           DETAIL                                  SEEN  LIVE</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">--------------  ------------------------------------------------------------  --------------------------------------  ----  ----</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">sensitive file  http://juice.lab.test:3000/ftp/package.json.bak               backup                                        403</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">api             http://juice.lab.test:3000/rest/products/search?q=apple       /rest/products/search                         200</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">api             http://juice.lab.test:3000/api/v1/Users?id=1                  /api/v1/Users                                 500</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">api             http://juice.lab.test:3000/api/v2/Users?id=2                  /api/v2/Users                                 500</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">parameters      http://juice.lab.test:3000/redirect?to=https://github.com/x   to</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">secret in URL   http://jenkins.lab.test/login?token=ghp_*******************…  token=ghp_************************1234        200</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">parameters      http://dvwa.lab.test/vulnerabilities/fi/?page=include.php     page</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">admin / debug   http://dvwa.lab.test/phpmyadmin/                              phpmyadmin                                    404</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">secret in URL   http://x.lab.test/a?password=Summ*********ret!&amp;id=4           password=Summ*********ret!                    -</tspan></text>
+<text x="20" y="305"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET    FINDING</tspan></text>
+<text x="20" y="323"><tspan fill="#484f58">--------  --------  -----------------------------------------------------</tspan></text>
+<text x="20" y="341"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      lab.test  2 URL(s) of lab.test carry tokens, keys or passwords</tspan></text>
+<text x="20" y="359"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       lab.test  1 backup / dump / config / log URL(s) in the archives</tspan></text>
+<text x="20" y="377"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       lab.test  Several API versions in the archives (/api/{v1,v2})</tspan></text>
+<text x="20" y="395"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      lab.test  4 interesting parameter name(s) across 12 URL(s)</tspan></text>
+</g>
+</svg>
